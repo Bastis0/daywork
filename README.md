@@ -28,7 +28,13 @@ JDK 17 und das Android-SDK (`ANDROID_HOME` oder `local.properties` mit `sdk.dir=
 ./gradlew :androidApp:assembleDebug         # Android
 ```
 
-Google Drive braucht eine eigene OAuth-Client-Datei (nicht im Repo); ohne sie wird ohne Google Drive gebaut.
+> **Achtung, Google Drive:** Die Google-Anbindung der fertigen Pakete ist **nicht** im Repo. Wer selbst baut und Google Drive
+> nutzen will, muss sie selbst einrichten (eigenes Google-Cloud-Projekt mit OAuth-Clients für Desktop und Android), siehe
+> [AGENTS.md](AGENTS.md#google-drive-im-eigenbau). Nextcloud/WebDAV und SMB gehen ohne Weiteres.
+> *Google Drive does not work in self-built versions until you register your own OAuth clients.*
+
+Wer selbst baut, stellt außerdem die Update-Adresse um, sonst bietet der Eigenbau die offiziellen Versionen an.
+Projektanleitung zum Weiterarbeiten (für Menschen und KI): [AGENTS.md](AGENTS.md).
 
 ## Lizenz
 
