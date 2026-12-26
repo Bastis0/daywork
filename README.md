@@ -36,6 +36,14 @@ JDK 17 und das Android-SDK (`ANDROID_HOME` oder `local.properties` mit `sdk.dir=
 Wer selbst baut, stellt außerdem die Update-Adresse um, sonst bietet der Eigenbau die offiziellen Versionen an.
 Projektanleitung zum Weiterarbeiten (für Menschen und KI): [AGENTS.md](AGENTS.md).
 
+## Entstehung und Haftung
+
+DayWork wurde mit Unterstützung von KI (Claude von Anthropic) programmiert und geprüft. Idee, Anforderungen und Entscheidungen
+stammen von Bastian Mertinkat, der Code entstand mit der KI. Ich bin kein Programmierer und übernehme keine Haftung für Fehler
+oder Datenverlust.
+
+*DayWork was developed with the help of AI (Claude by Anthropic). No warranty.*
+
 ## Lizenz
 
 Freie Software unter der **GNU AGPL 3** (`AGPL-3.0-only`) mit einer Ausnahme für die Google-Play-Dienste, siehe [`LICENSE.txt`](LICENSE.txt).
