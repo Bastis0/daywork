@@ -3,7 +3,7 @@
 Arbeitszeit erfassen, den Tag nach Themen planen und alles auf Android (Handy, Tablet), Linux und Windows gleich halten.
 *Track your working time, plan your day by topic and keep it in step on Android, Linux and Windows.*
 
-![DayWork](docs/website/screenshots/desktop-1-klassisch-heute.png)
+![DayWork im Design Cockpit](docs/website/screenshots/desktop-2-cockpit-dunkel.png)
 
 ## Funktionen
 
