@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets: one layout, it fits there (Bastian, 25.11.2026). -->
+<resources>
+    <item name="widget_small" type="layout">@layout/widget_work</item>
+    <item name="widget_medium" type="layout">@layout/widget_work</item>
+    <item name="widget_large" type="layout">@layout/widget_work</item>
+    <item name="widget_huge" type="layout">@layout/widget_work</item>
+</resources>

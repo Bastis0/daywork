@@ -1,0 +1,9 @@
+Herkunft der Lizenztexte (einmalig kopiert, 02.12.2026):
+- Apache-2.0.txt, LGPL-2.1.txt: Arch Linux /usr/share/licenses/spdx (SPDX-Texte)
+- OpenJDK-GPL-2.0-with-Classpath-Exception.txt, zlib.md: JDK 17 legal/java.base (LICENSE, zlib.md)
+- SLF4J-MIT.txt, BouncyCastle.md, JNA.txt: META-INF der gebündelten Jars
+- dbus-java-MIT.txt, mbassador-MIT.txt, Skia-BSD-3-Clause.txt: LICENSE der GitHub-Repositorien (hypfvieh/dbus-java, bennidi/mbassador, google/skia)
+- Adobe-DNG-SDK.txt: android.googlesource.com/platform/external/dng_sdk, LICENSE
+- HarfBuzz.txt, FreeType-FTL.txt, libwebp.txt, Expat.txt, ICU-Unicode.txt, libpng.txt, libjpeg-turbo.md, libjpeg-turbo-README.ijg:
+  Arch Linux /usr/share/licenses/<paket>
+- Inter-OFL.txt, NotoSerifDisplay-OFL.txt: app/src/commonMain/composeResources/files/licenses

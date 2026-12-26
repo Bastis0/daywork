@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=DayWork
+Comment=Arbeitszeit und Tagesplanung
+Exec=DayWork
+Icon=daywork
+Categories=Office;
+Terminal=false

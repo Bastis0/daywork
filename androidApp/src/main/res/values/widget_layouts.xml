@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Which layout a widget size uses. -->
+<resources>
+    <item name="widget_small" type="layout">@layout/widget_phone_small</item>
+    <item name="widget_medium" type="layout">@layout/widget_phone_medium</item>
+    <item name="widget_large" type="layout">@layout/widget_phone_large</item>
+    <item name="widget_huge" type="layout">@layout/widget_phone_huge</item>
+</resources>

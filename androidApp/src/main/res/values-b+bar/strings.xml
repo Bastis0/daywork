@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Upper Palatine dialect (Tirschenreuth), draft. Missing texts are German; nothing that PDF or CSV use belongs here. -->
+<resources>
+    <string name="channel_work">Arwatszeit</string>
+    <string name="channel_reminders">Erinnerunga</string>
+    <string name="action_stop">Afhäian</string>
+    <string name="action_open">Afmachn</string>
+    <string name="action_start_home">▶ Dahoim</string>
+    <string name="action_start_office_desc">Arwat im Büro ofanga</string>
+    <string name="action_start_home_desc">Arwat dahoim ofanga</string>
+    <string name="action_stop_desc">Mit da Arwat afhäian</string>
+    <string name="reminder_title">Arwatst nu?</string>
+    <string name="reminder_late">Nouch %1$s lafft d Arwat allaweil nu.</string>
+    <string name="reminder_long">D Arwat lafft scho länga wöi %1$s am Stück.</string>
+</resources>

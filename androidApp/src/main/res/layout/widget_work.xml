@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <Chronometer android:id="@+id/ist_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FFECEDE6" android:textSize="22sp" android:visibility="gone" />
+        <TextView android:id="@+id/ist_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FFECEDE6" android:textSize="22sp" />
+        <TextView android:id="@+id/soll_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="6dp" android:textColor="#FF9FA89C" android:textSize="16sp" />
+        <TextView android:id="@+id/diff_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:textSize="16sp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/problem_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+        android:maxLines="1" android:ellipsize="end" android:textColor="#FFE0906F" android:textSize="13sp" />
+    <TextView android:id="@+id/week_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="#FF9FA89C" android:textSize="13sp" android:maxLines="1" />
+    <TextView android:id="@+id/month_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FF9FA89C" android:textSize="13sp" android:maxLines="1" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:orientation="horizontal">
+        <Button android:id="@+id/btn_start_office" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginEnd="6dp"
+            android:background="@drawable/widget_button_primary" android:textColor="#FF102017" android:textAllCaps="false"
+            android:text="@string/action_start_office" android:contentDescription="@string/action_start_office_desc" />
+        <Button android:id="@+id/btn_start_home" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:background="@drawable/widget_button" android:textColor="#FFECEDE6" android:textAllCaps="false"
+            android:text="@string/action_start_home" android:contentDescription="@string/action_start_home_desc" />
+        <Button android:id="@+id/btn_stop" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:visibility="gone"
+            android:background="@drawable/widget_button" android:textColor="#FFECEDE6" android:textAllCaps="false"
+            android:text="■ Stopp" android:contentDescription="@string/action_stop_desc" />
+    </LinearLayout>
+</LinearLayout>

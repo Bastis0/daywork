@@ -1,0 +1,22 @@
+# Build
+.gradle/
+build/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Private / local
+.env*
+*.csv
+!core/src/**/testdata/*.csv
+
+

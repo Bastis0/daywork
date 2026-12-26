@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_work">Pracovní doba</string>
+    <string name="channel_work_desc">Když běží pracovní doba, DayWork ji zde zobrazí s tlačítkem Stop.</string>
+    <string name="channel_reminders">Připomenutí</string>
+    <string name="channel_reminders_desc">„Ještě pracuješ?“ pozdě večer nebo po dlouhé době v kuse.</string>
+    <string name="channel_planned">Termíny</string>
+    <string name="channel_planned_desc">Připomenutí před úkoly s časem.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open">Otevřít</string>
+    <string name="action_focus">Spustit soustředění</string>
+    <string name="action_start_office">▶ Kancelář</string>
+    <string name="action_start_home">▶ Home office</string>
+    <string name="action_start_office_desc">Začít práci v kanceláři</string>
+    <string name="action_start_home_desc">Začít práci z domova</string>
+    <string name="action_stop_desc">Zastavit práci</string>
+    <string name="widget_label">DayWork pracovní doba</string>
+    <string name="widget_desc">Pracovní doba dnes, týden a měsíc se startem a stopem</string>
+    <string name="focus_widget_label">DayWork Soustředění</string>
+    <string name="focus_widget_desc">Dnešní úkoly, spuštění, pozastavení a zastavení času soustředění</string>
+    <string name="reminder_title">Ještě pracuješ?</string>
+    <string name="reminder_late">Pracovní doba běží i po %1$s.</string>
+    <string name="reminder_long">Pracovní doba běží bez přestávky déle než %1$s.</string>
+</resources>

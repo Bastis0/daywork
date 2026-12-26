@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="DayWork">
+  <!-- Same shape as the app's icon (TrayIcons.kt goldTrayIcon): clock r 46, cut-out r 30.82 from 12 to 4 o'clock. -->
+  <path fill="#3A8F5C" fill-rule="evenodd"
+        d="M4,50 a46,46 0 1 0 92,0 a46,46 0 1 0 -92,0 Z
+           M50,50 L50,19.18 A30.82,30.82 0 1 0 76.69,65.41 Z"/>
+</svg>

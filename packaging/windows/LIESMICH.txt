@@ -1,0 +1,39 @@
+DayWork unter Windows bauen und benutzen
+========================================
+
+Bauen
+1. In diesem Ordner doppelt auf bauen.bat klicken.
+   Es muss nichts installiert werden: Java liegt in werkzeuge\jdk, Android wird fuer die Windows-App nicht gebraucht.
+   Beim ersten Mal werden Gradle und Bibliotheken geladen (Internet noetig, etwa 10 Minuten).
+2. Das Ergebnis liegt in fertig\DayWork-<Version>-windows.zip.
+Klappt etwas nicht: bauen.bat versucht es ein zweites Mal mit ausfuehrlichem Protokoll (bau-info.log). Schlaegt auch das fehl: bau.log und bau-info.log aufheben und Claude zeigen.
+
+Benutzen (auch auf dem Firmen-Notebook)
+1. Das ZIP auf die Festplatte entpacken, z. B. nach C:\Tools. Es entsteht der Ordner DayWork.
+   Nicht unter C:\Programme und nicht direkt aus dem ZIP starten.
+2. DayWork\DayWork.exe starten. Windows warnt beim ersten Start (unbekannter Herausgeber):
+   "Weitere Informationen" und dann "Trotzdem ausfuehren".
+3. Die Daten liegen in DayWork\data. Einstellungen > Synchronisation: Nextcloud eintragen (Ordner DayWork).
+
+Lizenz
+  LICENSE.txt (freie Software, GNU AGPL 3: AGPL-3.0-only; Quelltext: https://github.com/Bastis0/daywork) und THIRD-PARTY-NOTICES.txt (Komponenten Dritter) liegen im ZIP neben dem Ordner
+  DayWork; in der App unter Einstellungen > Ueber.
+
+Handbuch
+  In der App: Menue (drei Punkte) > Handbuch. Ohne App: DayWork\DayWork-Handbuch.html im Browser oeffnen.
+
+Aktualisieren
+1. DayWork beenden (Symbol neben der Uhr, Rechtsklick, Beenden).
+2. Das neue ZIP in denselben Ordner entpacken und Dateien ersetzen (DayWork.exe, app, runtime, DayWork-Handbuch.html).
+   Der Ordner data bleibt erhalten.
+
+Wichtig
+- Den Ordner DayWork nicht auf einen zweiten Rechner kopieren, sondern dort das ZIP neu entpacken.
+  Sonst haben zwei Rechner dieselbe Geraetekennung.
+- Wird der Ordner verschoben: "Mit dem System starten" in den Einstellungen einmal aus- und wieder einschalten.
+
+Ordner hier
+  quelle     Quelltext, wird von Linux aus ersetzt. Hier nichts aendern.
+  werkzeuge  Java fuer den Bau
+  fertig     gebaute ZIP-Dateien
+  STAND.txt  welcher Stand bereitliegt

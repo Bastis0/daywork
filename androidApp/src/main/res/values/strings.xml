@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_work">Arbeitszeit</string>
+    <string name="channel_work_desc">Läuft die Arbeitszeit, zeigt DayWork sie hier mit Stopp-Knopf.</string>
+    <string name="channel_reminders">Erinnerungen</string>
+    <string name="channel_reminders_desc">„Arbeitest du noch?“ spät abends oder nach langer Zeit am Stück.</string>
+    <string name="channel_planned">Termine</string>
+    <string name="channel_planned_desc">Erinnerung vor Aufgaben mit Uhrzeit.</string>
+    <string name="action_stop">Stopp</string>
+    <string name="action_open">Öffnen</string>
+    <string name="action_focus">Fokus starten</string>
+    <string name="action_start_office">▶ Büro</string>
+    <string name="action_start_home">▶ Homeoffice</string>
+    <string name="action_start_office_desc">Arbeit im Büro starten</string>
+    <string name="action_start_home_desc">Arbeit im Homeoffice starten</string>
+    <string name="action_stop_desc">Arbeit stoppen</string>
+    <string name="widget_label">DayWork Arbeitszeit</string>
+    <string name="widget_desc">Arbeitszeit heute, Woche und Monat mit Start und Stopp</string>
+    <string name="focus_widget_label">DayWork Fokus</string>
+    <string name="focus_widget_desc">Aufgaben von heute, Fokuszeit starten, pausieren und stoppen</string>
+    <string name="reminder_title">Arbeitest du noch?</string>
+    <string name="reminder_late">Die Arbeitszeit läuft noch nach %1$s.</string>
+    <string name="reminder_long">Die Arbeitszeit läuft seit mehr als %1$s am Stück.</string>
+</resources>

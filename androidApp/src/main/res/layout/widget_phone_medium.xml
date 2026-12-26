@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone only; tablets use widget_work in every size (values-sw600dp/widget_layouts.xml). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <Chronometer android:id="@+id/ist_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FFECEDE6" android:textSize="26sp" android:visibility="gone" />
+        <TextView android:id="@+id/ist_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FFECEDE6" android:textSize="26sp" />
+        <TextView android:id="@+id/soll_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:textColor="#FF9FA89C" android:textSize="17sp" android:maxLines="1" />
+        <TextView android:id="@+id/diff_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="10dp" android:textSize="17sp" android:maxLines="1" />
+    </LinearLayout>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <TextView android:id="@+id/problem_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+        android:maxLines="1" android:ellipsize="end" android:textColor="#FFE0906F" android:textSize="13sp" />
+    <TextView android:id="@+id/week_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FF9FA89C" android:textSize="14sp" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/month_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="2dp" android:textColor="#FF9FA89C" android:textSize="14sp" android:maxLines="1" android:ellipsize="end" />
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false">
+        <Button android:id="@+id/btn_start_office" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:layout_marginEnd="8dp" android:paddingHorizontal="6dp" android:maxLines="1" android:autoSizeTextType="uniform"
+            android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+            android:background="@drawable/widget_button_primary" android:textColor="#FF102017" android:textAllCaps="false"
+            android:text="@string/action_start_office" android:contentDescription="@string/action_start_office_desc" />
+        <Button android:id="@+id/btn_start_home" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:paddingHorizontal="6dp" android:maxLines="1" android:autoSizeTextType="uniform"
+            android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+            android:background="@drawable/widget_button" android:textColor="#FFECEDE6" android:textAllCaps="false"
+            android:text="@string/action_start_home" android:contentDescription="@string/action_start_home_desc" />
+        <Button android:id="@+id/btn_stop" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:visibility="gone" android:paddingHorizontal="6dp" android:maxLines="1" android:autoSizeTextType="uniform"
+            android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp"
+            android:background="@drawable/widget_button" android:textColor="#FFECEDE6" android:textAllCaps="false"
+            android:text="■ Stopp" android:contentDescription="@string/action_stop_desc" />
+    </LinearLayout>
+</LinearLayout>
